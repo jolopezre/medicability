@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-generative-artificial-intelligence-and-clinical-reasoning",
+  "estado": "pendiente",
+  "pmid": "43111809",
+  "doi": "10.1001/jamainternmed.2026.5426",
+  "titulo": "Generative Artificial Intelligence and Clinical Reasoning",
+  "tituloEs": null,
+  "revista": "JAMA internal medicine",
+  "autores": [
+    "Brode WM"
+  ],
+  "fechaPublicacion": "2026 Nov 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43111809/",
+  "resumenOriginal": "Importance: Generative artificial intelligence (AI) and large language models (LLMs) are entering clinical practice faster than the evidence or training needed to use them safely. Frontier models now outperform physicians on demanding clinical reasoning tasks in controlled evaluations, yet randomized clinical trials have shown that giving physicians access to these tools does not reliably improve clinical decision-making. Existing AI competency frameworks emphasize technical literacy, but not the clinical reasoning vulnerabilities that arise when physicians and models reason together. The central risk lies not in the model alone but at the physician-AI interface.\n\nObservations: Synthesizing the clinical reasoning and AI evaluation literatures, this article examines cognitive failure patterns at the physician-AI interface: fluency and overconfidence, anchoring and availability, automation bias, sycophancy and confirmation bias, and errors of omission. Drawn from cognitive psychology, human factors, machine learning, and AI alignment, these modes arise through different mechanisms but converge on similar errors that compound at their interaction. The human mechanism, AI behavior, and evidence on their interaction are described, paired with a practical microskill designed to safeguard reasoning at the point of physician-AI interaction, with corresponding design-level and system-level safeguards for developers and health systems. Systematic gaps in the AI evidence base, including the near-exclusive reliance on accuracy metrics and disconnect between benchmark performance and clinical safety, are also examined.\n\nConclusions and relevance: The greatest risk of clinical AI is miscalibrated trust at the physician-AI interface, ie, a physician not noticing when the model errs, or discarding the corrections it gets right, because the failures that produce human diagnostic error reappear in the tools used to prevent them. As AI moves from advisory chatbots to agentic systems embedded in the electronic health record, attention to these failure modes, and the reasoning habits and system-level safeguards they demand, becomes essential to safe practice.",
+  "mesh": [],
+  "palabrasClave": [],
+  "temas": [
+    "Razonamiento clínico",
+    "Error diagnóstico y metacognición",
+    "IA en educación médica"
+  ],
+  "puntaje": 32.5,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-01",
+  "publicadoEl": "2026-12-01",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

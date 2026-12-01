@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-01-development-and-evaluation-of-an-ai-framework-for-plastic-surgery-in-service-exa",
+  "estado": "pendiente",
+  "pmid": "43112310",
+  "doi": "10.1097/SAP.0000000000004950",
+  "titulo": "Development and Evaluation of an AI Framework for Plastic Surgery In-Service Examination Practice Questions",
+  "tituloEs": null,
+  "revista": "Annals of plastic surgery",
+  "autores": [
+    "Khan M",
+    "Parikh J",
+    "Centeno NC",
+    "Barrera JE",
+    "Lovely RS",
+    "Maddux S",
+    "Deering A",
+    "Marques E",
+    "Bombardelli J"
+  ],
+  "fechaPublicacion": "2026 Nov 30",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43112310/",
+  "resumenOriginal": "Background: Artificial intelligence can quickly produce medical test questions, but those questions may contain unsupported information or emphasize recall over clinical reasoning. We developed a structured, source-based method for generating Plastic Surgery In-Service Training Examination (PSITE)-style questions and evaluated the resulting questions against authentic PSITE items.\n\nMethods: We reviewed authentic 2020, 2021, and 2023 PSITE items to create initial question-writing rules. Claude Sonnet then generated 50 pilot questions using 2026 rationales. Two medical-education faculty members reviewed the pilot, and recurring problems were used to finalize a 12-rule framework. The locked framework (the finalized 12-rule instruction and quality-control system, held unchanged during validation) generated 50 questions from 25 selected 2022 rationales without individual question editing. Seven blinded plastic surgery residents and attending surgeons evaluated these questions, along with 25 authentic 2022 questions.\n\nResults: AI-generated and authentic questions received similar mean composite scores (4.54 vs. 4.55; P=0.835), with no significant differences in the 5 primary item-level quality measures. Across all reviewer responses, in-service examination acceptability was lower for AI-generated questions (85.7% vs. 95.2%; P=0.032), but the difference was not significant when each question was counted once (87.3% vs. 95.0%; P=0.289). AI-generated question prompts (stems) were shorter, readability was similar, and correct answers were not signaled by their length. A secondary analysis accounting for reviewer and question differences found modestly lower AI ratings for clinical relevance and answer validity.\n\nConclusions: This expert-informed process produced a separate set of AI-generated questions that reviewers generally rated highly, without experts editing individual questions before evaluation. The results support the use of AI within a source-based framework with expert oversight. They do not show that AI can replace expert question writers or that generated questions are psychometrically equivalent to authentic PSITE questions. Focusing expert effort on framework refinement and review may reduce the need for repeated drafting.",
+  "mesh": [],
+  "palabrasClave": [
+    "artificial intelligence",
+    "in-service examination",
+    "large language models",
+    "medical education",
+    "plastic surgery",
+    "question generation"
+  ],
+  "temas": [
+    "Razonamiento clínico",
+    "Docencia médica",
+    "IA en educación médica"
+  ],
+  "puntaje": 24,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-01",
+  "publicadoEl": "2026-12-01",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-01-how-medical-students-use-ai-for-learning-cross-sectional-survey-based-quality-im",
+  "estado": "pendiente",
+  "pmid": "43108552",
+  "doi": "10.2196/109763",
+  "titulo": "How Medical Students Use AI for Learning: Cross-Sectional, Survey-Based Quality Improvement Evaluation",
+  "tituloEs": null,
+  "revista": "JMIR medical education",
+  "autores": [
+    "Cole R",
+    "Hemmer PA",
+    "Moores L",
+    "Mears D",
+    "Samuel A",
+    "La Croix C",
+    "Pearce E",
+    "Elster E"
+  ],
+  "fechaPublicacion": "2026 Nov 26",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43108552/",
+  "resumenOriginal": "Background: AI is increasingly shaping medical student learning, yet institutions have limited data to guide the integration of these tools into medical education. As part of a quality improvement initiative, we evaluated students' AI use to inform institutional transformation toward AI-supported competency-based medical education.\n\nObjective: We aimed to characterize how first-year medical students use AI; identify opportunities for improving responsible AI-supported learning; and guide curricular, faculty development, and policy initiatives.\n\nMethods: We administered a program evaluation survey to first-year medical students following a neuroscience module. The survey assessed students' AI use, perceived effects on learning, and verification practices. To contextualize the findings, we conducted an exploratory cohort-level comparison of exam performance with that of prior cohorts.\n\nResults: Of 186 students, 171 (91.9%) reported using AI. Students most commonly used AI for exam preparation, content review, concept clarification, and practice question generation. Most students perceived AI as improving study efficiency (152/171, 88.9%) and helping in promoting understanding of difficult concepts (148/171, 86.5%), and 82.5% (141/171) agreed that they used AI tools to actively test their understanding. However, 21.6% (37/171) rarely or never verified AI-generated information, pointing to an important target for educational improvement. Cohort-level exam performance was similar to or modestly higher than that of prior cohorts.\n\nConclusions: This quality improvement initiative found that AI was already deeply embedded in students' learning and identified verification and responsible AI use as priorities for curricular planning, faculty development, and institutional guidance within the broader transition toward AI-supported competency-based medical education.",
+  "mesh": [
+    "Humans",
+    "Quality Improvement",
+    "Cross-Sectional Studies",
+    "Students, Medical",
+    "Artificial Intelligence",
+    "Surveys and Questionnaires",
+    "Education, Medical, Undergraduate",
+    "Female",
+    "Male",
+    "Learning",
+    "Curriculum",
+    "Program Evaluation"
+  ],
+  "palabrasClave": [
+    "AI",
+    "artificial intelligence",
+    "generative AI",
+    "medical students",
+    "quality improvement",
+    "self-regulated learning",
+    "strategic planning",
+    "undergraduate medical education"
+  ],
+  "temas": [
+    "Docencia médica",
+    "Evaluación y competencias",
+    "IA en educación médica"
+  ],
+  "puntaje": 29.5,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-01",
+  "publicadoEl": "2026-12-01",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-01-development-of-the-medream-career-development-model-and-a-graduation-portfolio-f",
+  "estado": "pendiente",
+  "pmid": "43108666",
+  "doi": "10.3946/kjme.2026.264",
+  "titulo": "Development of the MEDream career development model and a graduation portfolio for an integrated 6-year medical curriculum",
+  "tituloEs": null,
+  "revista": "Korean journal of medical education",
+  "autores": [
+    "Yune SJ",
+    "Lee SY",
+    "Lee HY",
+    "Kam BS",
+    "Lee JY",
+    "Im S"
+  ],
+  "fechaPublicacion": "2026 Dec",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43108666/",
+  "resumenOriginal": "Purpose: To describe MEDream, a career development program linked to a graduation portfolio, and identify priorities for refinement through expert review.\n\nMethods: Medical education faculty and support staff jointly developed the program. Six competency domains organized year-specific activities and portfolio records. Twenty MEDream items from a single-round survey of 25 experts were examined using means, standard deviations, and content validity ratios (CVRs), with thresholds adjusted for valid responses; CVRs were not calculated for two items on expected effectiveness.\n\nResults: MEDream comprised six stages, one for each year of the 6-year curriculum, connecting self-understanding, exploration, track design, clinical experience, and preparation for graduation. Expert feedback informed separate common and track-specific assessment items, 23 structured online portfolio forms, and a unified four-level rubric for faculty assessment of students' portfolios. Item means ranged from 3.96 to 4.64; 17 of the 18 items with CVRs met the criterion. The evaluation plan received the lowest rating (3.96&#xb1;0.89; CVR=0.36). Experts recommended clearer assessment criteria and portfolio guidance.\n\nConclusion: Expert review supported the proposed program structure while identifying evaluation planning as a priority. Implementation studies are needed to assess educational effectiveness.",
+  "mesh": [
+    "Curriculum",
+    "Humans",
+    "Education, Medical, Undergraduate",
+    "Faculty, Medical",
+    "Clinical Competence",
+    "Program Development",
+    "Educational Measurement",
+    "Program Evaluation",
+    "Models, Educational",
+    "Students, Medical"
+  ],
+  "palabrasClave": [
+    "Career choice",
+    "Curriculum",
+    "Mentoring",
+    "Program evaluation",
+    "Undergraduate medical education"
+  ],
+  "temas": [
+    "Docencia médica",
+    "Simulación y retroalimentación"
+  ],
+  "puntaje": 26,
+  "semana": "2026-S49",
+  "descubiertoEl": "2026-12-01",
+  "publicadoEl": "2026-12-01",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
