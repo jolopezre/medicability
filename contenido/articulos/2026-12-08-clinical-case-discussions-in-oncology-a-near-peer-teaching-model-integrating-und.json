@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-08-clinical-case-discussions-in-oncology-a-near-peer-teaching-model-integrating-und",
+  "estado": "pendiente",
+  "pmid": "43140100",
+  "doi": "10.1186/s12909-026-10741-6",
+  "titulo": "Clinical case discussions in oncology: a near-peer-teaching model integrating undergraduate medical students and resident physicians",
+  "tituloEs": null,
+  "revista": "BMC medical education",
+  "autores": [
+    "Puhr HC",
+    "Jeryczynski G",
+    "Mair MJ",
+    "Starzer AM",
+    "Steindl A",
+    "Minichsdorfer C",
+    "Rausch C",
+    "Preusser M",
+    "Fischer MR"
+  ],
+  "fechaPublicacion": "2026 Dec 4",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43140100/",
+  "resumenOriginal": "Background: Successful medical education requires not only knowledge but also the development of clinical reasoning, decision-making, and communication skills. The Clinical Case Discussion (CCD) model, a structured peer-teaching case-based learning approach, has shown effectiveness in various educational contexts. Yet it has not previously been applied within the domain of oncology nor evaluated in a setting that deliberately integrates undergraduate medical students with doctoral students who are concurrently resident physicians.\n\nMethods: A new oncology elective was designed using CCDs, involving ten undergraduate medical students and ten resident physicians per semester. Undergraduates served as case presenters, residents as moderators, and oncologists as faculty experts. Cases were selected from the New England Journal of Medicine. Two consecutive semesters were evaluated via standardized Likert-scale questionnaires and qualitative feedback from both participants and faculty.\n\nResults: Across both semesters, there were 36 participants. Participant evaluations (n&#x2009;=&#x2009;33) were overwhelmingly positive, with 82% \"absolutely\" recommending the course and 88% reporting \"strong\" or \"very strong\" improvements in clinical reasoning skills. Faculty feedback (n&#x2009;=&#x2009;6) highlighted high engagement, well-balanced student-faculty interaction, and above-expected knowledge gains. Suggested improvements included structured expert summaries and enhanced moderator training.\n\nConclusions: The CCD model, adapted to include resident physicians as moderators, was feasible, well-received, and fostered both clinical reasoning and mentoring skills. This near-peer approach offers a promising addition to the Clinical Reasoning Curriculum.",
+  "mesh": [
+    "Humans",
+    "Education, Medical, Undergraduate",
+    "Peer Group",
+    "Medical Oncology",
+    "Internship and Residency",
+    "Students, Medical",
+    "Clinical Competence",
+    "Curriculum",
+    "Problem-Based Learning",
+    "Teaching",
+    "Male",
+    "Models, Educational"
+  ],
+  "palabrasClave": [
+    "Case-based Learning",
+    "Clinical Reasoning",
+    "Education",
+    "Oncology",
+    "Peer Teaching"
+  ],
+  "temas": [
+    "Razonamiento clínico",
+    "Docencia médica",
+    "Simulación y retroalimentación"
+  ],
+  "puntaje": 32,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-08",
+  "publicadoEl": "2026-12-08",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

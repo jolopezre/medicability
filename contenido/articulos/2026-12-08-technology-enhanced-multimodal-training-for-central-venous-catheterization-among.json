@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-08-technology-enhanced-multimodal-training-for-central-venous-catheterization-among",
+  "estado": "pendiente",
+  "pmid": "43125640",
+  "doi": "10.2196/109902",
+  "titulo": "Technology-Enhanced Multimodal Training for Central Venous Catheterization Among Postgraduate Year 1 Residents: Nonrandomized Comparative Study",
+  "tituloEs": null,
+  "revista": "JMIR medical education",
+  "autores": [
+    "Tsai YM",
+    "Chiang MH",
+    "Wang YC",
+    "Hsu YD",
+    "Lin CS"
+  ],
+  "fechaPublicacion": "2026 Dec 2",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Comparative Study"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43125640/",
+  "resumenOriginal": "Background: Central venous catheterization (CVC) is a high-stakes core procedure; however, conventional bedside training may provide inconsistent opportunities for structured practice, assessment, and feedback. Technology-enhanced multimodal training may improve preparation despite its uncertain relationship with objectively assessed performance.\n\nObjective: This study primarily compared CVC objective structured clinical examination (OSCE) performance between postgraduate year 1 residents who participated in a technology-enhanced multimodal curriculum and those who received conventional training. Secondary analyses examined changes in self-rated CVC competence, and exploratory analyses assessed agreement in historical core entrustable professional activity (EPA) ratings and their associations with baseline CVC self-ratings.\n\nMethods: This single-center, exploratory, nonrandomized comparative educational study involved postgraduate year 1 residents from August 2023 to July 2024. Residents voluntarily registered for the workshop, yielding 27 intervention participants and 43 comparison residents. No objective baseline CVC assessment was performed, and no baseline participant characteristics were collected. The intervention group (n=27) received YouTube-delivered 3D anatomy videos with AI-generated narration, Zuvio-based care bundle questions, faculty-supervised simulation, and structured feedback. The comparison group (n=43) received usual institutional training and did not participate in the study workshop. All 70 residents completed the same tutor-rated CVC OSCE. Paired CVC-specific self-assessment data were available for all 27 residents. Available self- and supervisor-rated EPA data collected during final-year undergraduate clinical rotations were analyzed to assess agreement and construct alignment.\n\nResults: Among the 27 intervention participants, self-rated competence increased across all 8 CVC domains after adjustment for multiple comparisons (adjusted P=.001-.01). Median OSCE scores did not differ between the intervention and comparison groups (14.0, IQR 12.0-17.0 vs 14.0, IQR 11.5-16.0; P=.32). Pass rates were 70.4% (19/27) in the intervention group and 53.5% (23/43) in the comparison group (odds ratio 2.07, 95% CI 0.74-5.73; P=.21), with substantial uncertainty in the estimated between-group difference. No item-level between-group difference remained significant after false discovery rate adjustment. Agreement between self- and supervisor-rated entrustment varied across EPAs, and supervisor-rated EPAs were not significantly associated with baseline CVC-specific self-assessments (unadjusted P=.34-.92).\n\nConclusions: Residents' self-rated CVC competence increased after participation in the technology-enhanced multimodal curriculum. The between-group OSCE findings observed in this exploratory nonrandomized study were inconclusive. Nonrandomized allocation and the absence of objective baseline performance data preclude attributing the observed pass rate difference to the curriculum. Larger prospectively controlled studies incorporating baseline and follow-up procedural assessments are needed.",
+  "mesh": [
+    "Humans",
+    "Catheterization, Central Venous",
+    "Internship and Residency",
+    "Clinical Competence",
+    "Educational Measurement",
+    "Male",
+    "Female",
+    "Curriculum",
+    "Education, Medical, Graduate",
+    "Adult"
+  ],
+  "palabrasClave": [
+    "central venous catheterization",
+    "competency-based medical education",
+    "entrustable professional activity",
+    "objective structured clinical examination",
+    "simulation training",
+    "technology"
+  ],
+  "temas": [
+    "Docencia médica",
+    "Evaluación y competencias",
+    "Simulación y retroalimentación"
+  ],
+  "puntaje": 29.5,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-08",
+  "publicadoEl": "2026-12-08",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

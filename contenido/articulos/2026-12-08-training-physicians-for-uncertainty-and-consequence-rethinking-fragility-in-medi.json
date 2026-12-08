@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-08-training-physicians-for-uncertainty-and-consequence-rethinking-fragility-in-medi",
+  "estado": "pendiente",
+  "pmid": "43144507",
+  "doi": "10.1007/s10459-026-10603-2",
+  "titulo": "Training physicians for uncertainty and consequence: rethinking fragility in medical education",
+  "tituloEs": null,
+  "revista": "Advances in health sciences education : theory and practice",
+  "autores": [
+    "Andrade BB"
+  ],
+  "fechaPublicacion": "2026 Dec 6",
+  "tiposPublicacion": [
+    "Journal Article"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43144507/",
+  "resumenOriginal": "Medical education has become increasingly precise in defining competence, documenting progression and justifying entrustment. That progress was necessary, but it leaves a harder problem incompletely formed: how physicians learn to improve judgment when clinical reality returns through uncertainty, consequence and institutional imperfection. This article proposes antifragile medical formation as a theoretical framework for this problem. Inspired by, but not centered on, Nassim Taleb's distinction between fragility, robustness and antifragility, the framework is grounded in health professions education scholarship on competence-based education, adaptive expertise, clinical reasoning, uncertainty tolerance, professional identity formation, programmatic assessment, psychological safety and complexity. I define antifragile medical formation as the supervised developmental process through which physicians improve judgment when uncertainty is followed by action, consequence, reflection and revised responsibility, without converting educational difficulty into harm. The article argues that antifragile formation adds four linked concerns to existing educational theory: the visible return of consequence to the learner, restraint as a clinical achievement, institutional responsibility for the conditions of learning, and a workable boundary between formative difficulty and harm. Its central claim is simple: medical education should not ask only whether learners can perform competence under observation, but whether their judgment becomes wiser when reality resists the curriculum.",
+  "mesh": [],
+  "palabrasClave": [
+    "Antifragility",
+    "Clinical judgment",
+    "Competence-based medical education",
+    "Medical education",
+    "Programmatic assessment",
+    "Uncertainty"
+  ],
+  "temas": [
+    "Razonamiento clínico",
+    "Docencia médica",
+    "Evaluación y competencias"
+  ],
+  "puntaje": 32.5,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-08",
+  "publicadoEl": "2026-12-08",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

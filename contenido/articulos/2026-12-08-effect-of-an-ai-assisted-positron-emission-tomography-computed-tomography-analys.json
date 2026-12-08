@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-08-effect-of-an-ai-assisted-positron-emission-tomography-computed-tomography-analys",
+  "estado": "pendiente",
+  "pmid": "43125659",
+  "doi": "10.2196/100375",
+  "titulo": "Effect of an AI-Assisted Positron Emission Tomography/Computed Tomography Analysis Platform on Image Interpretation Skills Among Undergraduate Medical Imaging Students: Randomized Controlled Trial",
+  "tituloEs": null,
+  "revista": "JMIR medical education",
+  "autores": [
+    "Zhang S",
+    "Chen B",
+    "Dong Y",
+    "Wang X",
+    "Zhang S",
+    "Zhang J",
+    "Du X",
+    "Feng H",
+    "Yang C"
+  ],
+  "fechaPublicacion": "2026 Dec 2",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43125659/",
+  "resumenOriginal": "Background: Positron emission tomography/computed tomography (PET/CT) interpretation is a core competency in China's 5-year Bachelor of Medicine in Medical Imaging curriculum, but undergraduate learners may have limited opportunities for structured image interpretation. AI-assisted platforms may provide visual and analytic scaffolding.\n\nObjective: This study aimed to evaluate the effect of an AI-assisted PET/CT analysis platform on image interpretation performance among undergraduate medical imaging students.\n\nMethods: In this parallel-group randomized controlled trial, 68 fourth-year students were randomly assigned in a 1:1 ratio to AI-assisted or traditional practical training. Both groups received the same content, cases, training duration, instructors, and final assessment; only the image-viewing platform differed during training. Two participants in the traditional group were absent from the postintervention assessment. The primary outcome was the total score on a 30-point postintervention case analysis examination. Secondary outcomes were performance across anatomical domains and prespecified assessment dimensions. The final assessment was administered on a conventional workstation without AI assistance.\n\nResults: A total of 66 students completed the assessment (AI-assisted: n=34 and traditional: n=32). The AI-assisted group achieved a higher median total score than the traditional group (21.0, IQR 19.75-22.0 vs 16.5, IQR 14.5-18.0; P<.001). The advantage was evident in pulmonary diagnosis (P=.003) and lymph node diagnosis (P<.001) but not in skeletal diagnosis (P=.14). At the dimension level, the AI-assisted group achieved higher scores for standardized uptake value measurement (P<.001), lesion localization (P<.001), and diagnostic impression (P<.001), whereas scores for lesion size measurement (P=.51), lesion morphological description (P=.59), and number of lesions detected (P=.05) did not differ significantly between groups.\n\nConclusions: AI-assisted PET/CT training was associated with better short-term performance, particularly in competencies requiring anatomical localization, quantitative interpretation, and integration of findings into a diagnostic impression. The findings support the selective, competency-based integration of AI into undergraduate PET/CT education.",
+  "mesh": [
+    "Humans",
+    "Education, Medical, Undergraduate",
+    "Positron Emission Tomography Computed Tomography",
+    "Female",
+    "Male",
+    "Educational Measurement",
+    "China",
+    "Clinical Competence",
+    "Students, Medical",
+    "Artificial Intelligence",
+    "Image Interpretation, Computer-Assisted",
+    "Adult"
+  ],
+  "palabrasClave": [
+    "AI",
+    "artificial intelligence",
+    "medical imaging",
+    "nuclear medicine",
+    "positron emission tomography/computed tomography",
+    "undergraduate medical education"
+  ],
+  "temas": [
+    "Docencia médica",
+    "Evaluación y competencias"
+  ],
+  "puntaje": 31.5,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-08",
+  "publicadoEl": "2026-12-08",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}

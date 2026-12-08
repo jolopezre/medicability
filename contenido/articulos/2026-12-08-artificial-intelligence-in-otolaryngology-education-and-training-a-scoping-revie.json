@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-08-artificial-intelligence-in-otolaryngology-education-and-training-a-scoping-revie",
+  "estado": "pendiente",
+  "pmid": "43144370",
+  "doi": "10.2147/AMEP.S632526",
+  "titulo": "Artificial Intelligence in Otolaryngology Education and Training: A Scoping Review",
+  "tituloEs": null,
+  "revista": "Advances in medical education and practice",
+  "autores": [
+    "Kalliyath J",
+    "Valappil SS",
+    "Kalliyath J",
+    "Kanaan Y",
+    "Khalil H"
+  ],
+  "fechaPublicacion": "2026",
+  "tiposPublicacion": [
+    "Journal Article",
+    "Review"
+  ],
+  "enlace": "https://pubmed.ncbi.nlm.nih.gov/43144370/",
+  "resumenOriginal": "Purpose: Artificial intelligence (AI) is increasingly being incorporated into medical education. This scoping review aimed to map the applications, outcomes and evidence base of AI within otolaryngology education and training across undergraduate, postgraduate and practising clinician populations.\n\nMethods: A scoping review was conducted according to Joanna Briggs Institute methodology and reported in accordance with PRISMA-ScR. MEDLINE, Embase, the Cochrane Library and Education Resources Information Center (ERIC) were searched on 31 March 2026 for English-language, peer-reviewed studies published from January 2020 to March 2026. The protocol was prospectively registered on the Open Science Framework (10.17605/OSF.IO/TJEYM). Methodological quality was assessed using the Medical Education Research Study Quality Instrument (MERSQI), and findings were synthesised narratively.\n\nResults: Twenty-two studies were included. Large language models were the most frequently evaluated AI modality (n=14). By primary purpose, 13 studies benchmarked AI performance, three directly evaluated learner-focused educational interventions and six evaluated AI-assisted assessment, training or simulation. Many LLM studies assessed system performance rather than learner outcomes. Learner-focused evidence was limited and predominantly concerned short-term knowledge, technical, diagnostic or simulation-based outcomes. The mean MERSQI score was 11.7 (SD 1.4), indicating moderate methodological quality.\n\nConclusion: AI applications in otolaryngology education and training are expanding, but the evidence base remains dominated by benchmarking and short-term studies. Direct evidence of improved knowledge retention, workplace competence, patient outcomes or curriculum integration remains limited. Future research should prioritise learner-centred, longitudinal and externally validated evaluations alongside clear governance for safe educational implementation.",
+  "mesh": [],
+  "palabrasClave": [
+    "artificial intelligence",
+    "large language models",
+    "medical education",
+    "otolaryngology",
+    "scoping review",
+    "surgical education"
+  ],
+  "temas": [
+    "Docencia médica",
+    "Simulación y retroalimentación",
+    "IA en educación médica"
+  ],
+  "puntaje": 31,
+  "semana": "2026-S50",
+  "descubiertoEl": "2026-12-08",
+  "publicadoEl": "2026-12-08",
+  "tips": null,
+  "sintesis": null,
+  "aplicacionDocente": null,
+  "infografia": null
+}
